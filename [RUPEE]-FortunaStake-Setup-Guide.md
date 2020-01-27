@@ -134,7 +134,7 @@ Save Changes
 **Step 5**
 Restart Qt Wallet
 
-###Starting Fortuna Stake
+### Starting Fortuna Stake
 
 **Step 1**
 Open _Debug Console_ and type ```fortunastake start-alias FS1``` 
