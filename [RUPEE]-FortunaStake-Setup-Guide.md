@@ -83,9 +83,9 @@ Compile Daemon
 
 Then you need to modify the rupeeevolution.conf file in the .rupeeevolution folder
 
-```nano /root/.innova/innova.conf```
+```nano /root/.rupeeevolution/rupeeevolution.conf```
 
-Then change port from 14530 to-> 14539
+Then change port from 64630 to-> 64638
 
 Set ```fortunastake=0``` to 1 (true)
 
