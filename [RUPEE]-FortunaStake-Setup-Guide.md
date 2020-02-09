@@ -112,7 +112,7 @@ A window will popup after clicking the _Create_ button, from here you must fill 
 
 ```Alias - Address Label for Selfsend - Example: FS1```
 
-```Address - VPSIP:14539```
+```Address - VPSIP:64638```
 
 ```Privkey - fortunastake genkey```
 
