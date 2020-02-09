@@ -6,7 +6,7 @@
 Click on Receive Coins tab in top toolbar and select the button in the bottom left hand corner named _New Address_. Type the Label for address (Example - FS1) and click ok.
 
 **Step 2** 
-Right Click new address entry in the Address List (Will pop up after you click ok) and click _Copy Address_. From there head to the Send Coins tab in the top toolbar and paste in the _Pay To_ section (The Label should auto-fill with the label name you entered when creating the address). In the _Amount_ section type 25000 then click the _Send_ button in the bottom right corner. Confirm Send & Confirm Transaction Fee.
+Right Click new address entry in the Address List (Will pop up after you click ok) and click _Copy Address_. From there head to the Send Coins tab in the top toolbar and paste in the _Pay To_ section (The Label should auto-fill with the label name you entered when creating the address). In the _Amount_ section type 8400 then click the _Send_ button in the bottom right corner. Confirm Send & Confirm Transaction Fee.
 
 **Step 3**
 Wait 500 Confirmations (During the wait you can configure the VPS server)
