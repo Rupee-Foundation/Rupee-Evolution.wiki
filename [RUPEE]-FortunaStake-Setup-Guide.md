@@ -97,7 +97,7 @@ After press Ctrl + X then Y then press Enter
 
 After run the daemon to sync with the network
 
-```rupeeevolutiond -daemon```
+```./rupeeevolutiond -daemon```
 
 ### Local Wallet Configuration
 
