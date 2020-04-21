@@ -17,7 +17,7 @@ Log into VPS (Can be acquired from a service like Vultr, OVH, or DigitalOcean) v
 
 Update Linux 
 
-```sudo apt-get update && apt-get updgrade -y```
+```sudo apt-get update && apt-get upgrade -y```
 
 Install Dependencies
 
