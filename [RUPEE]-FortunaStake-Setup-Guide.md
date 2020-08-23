@@ -21,7 +21,8 @@ Update Linux
 
 Install Dependencies
 
-```sudo apt-get install build-essential && sudo apt-get install libssl-dev && sudo apt-get install libdb++-dev && sudo apt-get install libboost-all-dev && sudo apt-get install libminiupnpc-dev && sudo apt-get install libqrencode-dev```
+```sudo apt-get --assume-yes install git unzip build-essential libssl-dev libdb++-dev libboost-all-dev libqrencode-dev libminiupnpc-dev libevent-dev obfs4proxy
+```
 
 ```sudo apt-get install libevent-dev && sudo apt-get install obfs4proxy```
 
